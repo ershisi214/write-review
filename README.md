@@ -17,6 +17,18 @@ Turn fragmented dining, shopping, travel, product, or service notes into natural
 
 ### Codex quick install
 
+Install for the current user so Codex can use the skill in every project:
+
+```bash
+npx skills add ershisi214/write-review --skill write-review --agent codex -g -y
+```
+
+Codex detects new skills automatically. If it does not appear, restart Codex.
+
+### Interactive install
+
+Use the interactive installer to choose another supported agent or installation scope:
+
 ```bash
 npx skills add ershisi214/write-review --skill write-review -g
 ```
